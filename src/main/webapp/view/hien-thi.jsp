@@ -13,6 +13,7 @@
     <title>Title</title>
 </head>
 <body>
+<h1>HAHHAHAHAHA</h1>
 <form action="/hoc-sinh/them" method="post">
     <label>Họ tên</label>
     <input type="text" name="hoTen" required>
