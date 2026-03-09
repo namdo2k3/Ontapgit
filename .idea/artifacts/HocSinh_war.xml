@@ -1,0 +1,14 @@
+<component name="ArtifactManager">
+  <artifact type="war" name="HocSinh:war">
+    <output-path>$PROJECT_DIR$/target</output-path>
+    <properties id="maven-jee-properties">
+      <options>
+        <module>HocSinh</module>
+        <packaging>war</packaging>
+      </options>
+    </properties>
+    <root id="archive" name="HocSinh-1.0-SNAPSHOT.war">
+      <element id="artifact" artifact-name="HocSinh:war exploded" />
+    </root>
+  </artifact>
+</component>
